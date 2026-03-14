@@ -1,0 +1,16 @@
+{
+  "name": "javascript-quiz-application",
+  "version": "1.0.0",
+  "description": "Interactive console-based quiz application for CSE 310",
+  "main": "quiz.js",
+  "scripts": {
+    "start": "node quiz.js",
+    "dev": "node quiz.js"
+  },
+  "keywords": ["quiz", "javascript", "education", "cse310"],
+  "author": "OSUAGWU PRINCE HENRY",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
